@@ -72,4 +72,5 @@ This helped me get a better understanding of the attention mechanism used in Tra
 
 ---
 
-**Week 8 Completed**
+## Conclusion
+Through this task, I gained a practical understanding of how attention mechanisms work in Transformer models. I successfully implemented Scaled Dot-Product Attention and Multi-Head Attention using PyTorch. I also learned how Query, Key, and Value are used to calculate attention weights, how causal masking works, and how multiple attention heads process information simultaneously. Overall, this task helped me understand the basic working of attention mechanisms and their importance in deep learning.
